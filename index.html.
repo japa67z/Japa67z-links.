@@ -1,1 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JAPA67Z 👻</title>
+<style>
+body {
+  background: #09060f;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 60px 20px;
+}
+h1 { font-size: 42px; }
+p { color: #c9b9dc; }
+a {
+  display: block;
+  max-width: 350px;
+  margin: 20px auto;
+  padding: 18px;
+  background: #6525a8;
+  border-radius: 14px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover { background: #843bd1; }
+footer { color: #806b96; margin-top: 35px; }
+</style>
+</head>
+<body>
+<h1>👻 JAPA67Z</h1>
+<p>MINHAS REDES OFICIAIS</p>
 
+<a href="https://www.tiktok.com/@japa67z">🎵 MEU TIKTOK</a>
+<a href="https://discord.gg/pmEdnCmV">💬 ME ADICIONAR NO DISCORD</a>
+<a href="https://kick.com/itzghost9503">🟢 MINHA KICK</a>
+
+<footer>© 2026 JAPA67Z</footer>
+</body>
+</html>
